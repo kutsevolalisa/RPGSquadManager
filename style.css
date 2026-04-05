@@ -1,0 +1,55 @@
+#app {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.card {
+    border-radius: 10px;
+    padding: 15px;
+    width: 200px;
+    background-color: #c1dbe8;
+    text-align: center;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+    padding-bottom: 5px;
+}
+
+.card p {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 8px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #eee;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ddd;
+    border: 2px solid #333;
+
+}
+
+
+.attack { color: #ff003b; }
+.heal { color: #009a23; }
+.special { color: #0010ff; }
